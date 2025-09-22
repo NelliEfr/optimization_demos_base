@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Демки useMemo/useCallback</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, sans-serif; margin: 0; }
+      .wrap { max-width: 1200px; margin: 0 auto; padding: 24px; }
+      .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+      .card { border: 1px solid #5553; border-radius: 12px; padding: 16px; }
+      .muted { opacity: 0.7; font-size: 12px; }
+      .btn { padding: 8px 12px; border-radius: 8px; border: 1px solid #5555; background: transparent; cursor: pointer; }
+      .btn[aria-pressed="true"] { outline: 2px solid currentColor; }
+      .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace; }
+      table { width: 100%; border-collapse: collapse; }
+      th, td { border-bottom: 1px dashed #5553; padding: 6px 8px; text-align: left; }
+      .chip { font-size: 12px; padding: 2px 8px; border-radius: 999px; border: 1px solid #5555; }
+      .ok { color: #157a37; }
+      .warn { color: #8a4b08; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
